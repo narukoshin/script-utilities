@@ -4,7 +4,7 @@
 # https://github.com/narukoshin
 # Descr: Utility for creating and activating a Python virtual environment.
 #
-# Automation is the way i go - because im just lazy and want to finish faster..
+# Automation is the way i go - because im just lazy and want to go slep faster..
 
 set -e
 
